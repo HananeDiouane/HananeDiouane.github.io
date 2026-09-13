@@ -1,69 +1,37 @@
 # hananediouane.com
 
-Personal professional website for Hanane Diouane — Architect & Environmental Consultant.
+Site personnel de Hanane Diouane — Éco-conception & AMO environnementale.
 
-## Tech Stack
+Refonte minimaliste blanche et graphique : parcours, formations, huit certifications détaillées, quatre services et contact. Français, anglais et arabe avec lecture de droite à gauche.
 
-- React 18 + Vite
-- Tailwind CSS (via CDN)
-- Lucide React icons
-- GitHub Pages deployment
+## Développement
 
-## Development
+Installer les dépendances avec `npm ci`, puis lancer `npm run dev`.
 
-```bash
-npm install
-npm run dev
-```
+`npm run build` prépare le site dans `dist`. `npm run preview` affiche cette version compilée.
 
-## Build
+## Publication
 
-```bash
-npm run build
-npm run preview
-```
+Le dépôt `HananeDiouane/HananeDiouane.github.io` publie sur **GitHub Pages**. Chaque envoi sur `main` déclenche le workflow `.github/workflows/deploy.yml`.
 
-## Deployment
-
-Push to `main` branch — GitHub Actions auto-deploys to GitHub Pages.
+Le domaine **hananediouane.com** est conservé dans `public/CNAME`. Cloudflare gère le DNS et le proxy. Aucun service Google Cloud n'est utilisé.
 
 ## Structure
 
-```
-├── public/
-│   ├── photo-hanane.jpg    # Professional photo (add your own)
-│   ├── favicon.svg
-│   ├── CNAME
-│   └── robots.txt
-├── src/
-│   ├── App.jsx
-│   ├── main.jsx
-│   ├── translations.js
-│   └── index.css
-├── index.html
-├── package.json
-└── vite.config.js
-```
+- `src/App.jsx` : rendu de la page, navigation et changement de langue.
+- `src/translations.js` : informations et textes des trois langues.
+- `src/index.css`, `src/sections.css` : présentation adaptative.
+- `public/architecture.jpg` : photographie d'illustration de [Kimon Maritz sur Unsplash](https://unsplash.com/photos/worms-eye-view-photography-of-concrete-building-mQiZnKwGXW0), sans attribution du bâtiment à Hanane.
+- `index.html` : métadonnées et entrée du site.
 
-## Customization
+La mise en page utilise le DOM natif et est compilée par le flux Vite existant. Les descriptions, dates, organismes et liens d'origine sont préservés. Les intitulés personnels ont été adaptés pour ne pas attribuer le titre professionnel d'architecte ; le diplôme reste identifié dans la formation.
 
-1. Add your professional photo to `public/photo-hanane.jpg`
-2. Update `src/translations.js` for content changes
-3. Update meta tags in `index.html`
-4. Replace `{FORM_ID}` in `src/App.jsx` with your Formspree form ID
+## Contact
 
-## 📧 Email Setup
+Le formulaire prépare un email dans l'application du visiteur. Il n'envoie aucun message lui-même et n'affiche pas de fausse confirmation d'envoi. Le lien direct `contact@hananediouane.com` et LinkedIn restent accessibles.
 
-`contact@hananediouane.com` is configured via **Cloudflare Email Routing** (free) with Gmail as the backend.
+Les notes existantes sur la redirection de l'adresse email sont conservées dans [docs/EMAIL-SETUP.md](docs/EMAIL-SETUP.md).
 
-- **Receive emails:** Cloudflare forwards `contact@hananediouane.com` → your Gmail
-- **Send emails:** Gmail "Send mail as" feature lets you reply as `contact@hananediouane.com`
-- **Contact form:** Formspree sends form submissions to `contact@hananediouane.com`
-
-**Privacy:** No personal email address is ever exposed on the site or in source code.
-
-See [`docs/EMAIL-SETUP.md`](docs/EMAIL-SETUP.md) for step-by-step setup instructions.
-
-## License
+## Licence
 
 MIT
