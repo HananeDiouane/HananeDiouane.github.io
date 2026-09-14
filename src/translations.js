@@ -18,7 +18,7 @@ export const content = {
     "about": {
       "label": "Parcours",
       "title": "Une culture de la conception,\nune expertise en durabilité.",
-      "bio": "Après plus de 10 ans d'expérience entre le Maroc, les États-Unis et la France, j'ai développé une double compétence rare : la capacité de concevoir des espaces esthétiques tout en maîtrisant les exigences techniques les plus complexes des certifications internationales.",
+      "bio": "Après plus de 10 ans d’expérience entre le Maroc et la France, j’ai développé une double compétence rare : la capacité de concevoir des espaces esthétiques tout en maîtrisant les exigences techniques les plus complexes des certifications internationales.",
       "exp_title": "Expérience",
       "edu_title": "Formation",
       "cert_title": "Certifications",
@@ -39,7 +39,7 @@ export const content = {
           "year": "2015",
           "role": "Stagiaire",
           "company": "Autodesk, San Francisco",
-          "desc": "Immersion technologique et BIM."
+          "desc": "Stage de 2 mois : immersion technologique et BIM."
         }
       ],
       "formation": [
@@ -56,52 +56,60 @@ export const content = {
       ],
       "certifications": [
         {
-          "title": "LEED AP Building Design + Construction (BD+C)",
-          "org": "USGBC / GBCI",
+          "title": "LEED AP® Building Design + Construction",
+          "org": "U.S. Green Building Council® / GBCI",
           "desc": "Certification spécialisée en conception et construction de bâtiments verts. Expertise en intégration des stratégies durables dès la phase de conception.",
-          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604"
+          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604",
+          "short": "LEED AP® BD+C"
         },
         {
-          "title": "LEED AP Homes",
-          "org": "USGBC / GBCI",
-          "desc": "Spécialisation dans la conception résidentielle durable. Maîtrise des critères LEED pour les maisons et logements collectifs de faible hauteur.",
-          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604"
+          "title": "LEED AP® Homes",
+          "org": "U.S. Green Building Council® / GBCI",
+          "desc": "Spécialisation dans la conception résidentielle durable. Maîtrise des critères LEED® pour les maisons et logements collectifs de faible hauteur.",
+          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604",
+          "short": "LEED AP® Homes"
         },
         {
-          "title": "WELL Accredited Professional (WELL AP)",
-          "org": "IWBI",
-          "desc": "Expertise en conception centrée sur la santé et le bien-être des occupants. Application du référentiel WELL pour la qualité de l'air, la lumière et le confort.",
-          "link": "https://account.wellcertified.com/directories/users/hanane-1"
+          "title": "WELL Accredited Professional™ (WELL AP™)",
+          "org": "International WELL Building Institute",
+          "desc": "Expertise en conception centrée sur la santé et le bien-être des occupants. Application du référentiel WELL™ pour la qualité de l'air, la lumière et le confort.",
+          "link": "https://account.wellcertified.com/directories/users/hanane-1",
+          "short": "WELL AP™"
         },
         {
-          "title": "Référent technique NF Habitat – NF Habitat HQE",
-          "org": "Certivéa / Alliance HQE",
+          "title": "Référent technique NF Habitat – NF Habitat HQE™",
+          "org": "CERQUAL Qualitel Certification",
           "desc": "Référentiel français de haute qualité environnementale. Maîtrise des 14 cibles couvrant l'éco-construction, l'éco-gestion, le confort et la santé.",
-          "link": "https://www.qualitel.org/professionnels/uploads/Liste_Referents_Technique.pdf#page=17"
+          "link": "https://www.qualitel.org/professionnels/uploads/Liste_Referents_Technique.pdf#page=17",
+          "short": "Référent NF Habitat HQE™"
         },
         {
           "title": "Living Future Accreditation (LFA)",
-          "org": "ILFI",
+          "org": "International Living Future Institute",
           "desc": "Certification en design régénératif. Maîtrise des programmes Living Building Challenge, Declare et Just pour des bâtiments qui vont au-delà du durable vers le régénératif.",
-          "link": "https://www.linkedin.com/posts/living-future-europe_livingfutureeurope-lfa-regenerativedesign-activity-7113085499493236736-kxrg/"
+          "link": "https://www.linkedin.com/posts/living-future-europe_livingfutureeurope-lfa-regenerativedesign-activity-7113085499493236736-kxrg/",
+          "short": "LFA"
         },
         {
-          "title": "Project Management Professional (PMP)",
-          "org": "PMI",
+          "title": "Project Management Professional (PMP)®",
+          "org": "Project Management Institute, Inc.",
           "desc": "Certification en gestion de projets reconnue mondialement. Compétences avancées en planification, exécution et suivi de projets complexes.",
-          "link": "https://www.credly.com/badges/3923f3ee-d027-419b-b966-b490c5813aad/public_url"
+          "link": "https://www.credly.com/badges/3923f3ee-d027-419b-b966-b490c5813aad/public_url",
+          "short": "Certification PMP®"
         },
         {
-          "title": "Fitwel Ambassador",
+          "title": "Fitwel® Ambassador",
           "org": "Center for Active Design",
           "desc": "Certification axée sur l'impact sanitaire des bâtiments. Approche evidence-based intégrant l'activité physique, la sécurité alimentaire et le bien-être mental.",
-          "link": "https://www.fitwel.org/ambassadors"
+          "link": "https://www.fitwel.org/ambassadors",
+          "short": "Fitwel® Ambassador"
         },
         {
           "title": "EcoDistricts Accredited Professional (AP)",
           "org": "EcoDistricts",
           "desc": "Certification en développement urbain durable à l'échelle du quartier. Maîtrise du protocole EcoDistricts fondé sur l'équité, la résilience et la protection climatique.",
-          "link": ""
+          "link": "",
+          "short": "EcoDistricts AP"
         }
       ]
     },
@@ -123,12 +131,12 @@ export const content = {
         {
           "num": "02",
           "title": "AMO Qualité\nEnvironnementale",
-          "desc": "Accompagnement stratégique pour l'obtention des certifications HQE, BREEAM, WELL et LEED.",
+          "desc": "Accompagnement stratégique pour l'obtention des certifications HQE™, BREEAM®, WELL™ et LEED®.",
           "tags": [
-            "LEED",
-            "WELL",
-            "HQE",
-            "BREEAM"
+            "LEED®",
+            "WELL™",
+            "HQE™",
+            "BREEAM®"
           ]
         },
         {
@@ -144,12 +152,13 @@ export const content = {
         {
           "num": "04",
           "title": "Formation\n& Mentoring",
-          "desc": "Préparation intensive aux examens d'accréditation LEED et WELL. Méthodologie et décryptage des QCM.",
+          "desc": "Préparation intensive aux examens d'accréditation LEED® et WELL™. Méthodologie et décryptage des QCM.",
           "tags": [
-            "LEED GA",
-            "LEED AP",
-            "WELL AP"
-          ]
+            "LEED® Green Associate™",
+            "LEED AP®",
+            "WELL AP™"
+          ],
+          "notice": "Préparation indépendante : Hanane Diouane n’est affiliée ni à U.S. Green Building Council® ni à Green Business Certification Inc.™ (GBCI). Elle n’administre pas les programmes LEED AP® et LEED® Green Associate™. USGBC® et GBCI ne recommandent ni n’approuvent ses formations ou services."
         }
       ]
     },
@@ -174,10 +183,56 @@ export const content = {
       "portfolio": "Portfolio",
       "courses": "Cours"
     },
+    "trademarks": {
+      "heading": "Marques et accréditations",
+      "intro": "Les marques citées appartiennent aux organismes suivants. PMP et Project Management Professional sont des marques déposées de Project Management Institute, Inc.",
+      "training": "Préparation indépendante : Hanane Diouane n’est affiliée ni à U.S. Green Building Council® ni à Green Business Certification Inc.™ (GBCI). Elle n’administre pas les programmes LEED AP® et LEED® Green Associate™. USGBC® et GBCI ne recommandent ni n’approuvent ses formations ou services.",
+      "pmp": "Certification PMP®",
+      "nf": "Référent NF Habitat HQE™",
+      "owners": [
+        {
+          "marks": "LEED®, LEED AP® & LEED® Green Associate™",
+          "owner": "U.S. Green Building Council®",
+          "url": "https://www.usgbc.org/"
+        },
+        {
+          "marks": "WELL™ & WELL AP™",
+          "owner": "International WELL Building Institute",
+          "url": "https://www.wellcertified.com/"
+        },
+        {
+          "marks": "PMP® & Project Management Professional",
+          "owner": "Project Management Institute, Inc.",
+          "url": "https://www.pmi.org/"
+        },
+        {
+          "marks": "Fitwel®",
+          "owner": "U.S. Department of Health and Human Services (HHS)",
+          "url": "https://www.fitwel.org/fitwel-marketing-guidelines/"
+        },
+        {
+          "marks": "NF",
+          "owner": "AFNOR",
+          "url": "https://marque-nf.com/mentions-legales/"
+        },
+        {
+          "marks": "HQE™",
+          "owner": "Alliance HQE-GBC",
+          "url": "https://www.hqegbc.org/qui-sommes-nous-alliance-hqe-gbc/usage-de-la-marque-hqe/"
+        },
+        {
+          "marks": "BREEAM®",
+          "owner": "BRE (Building Research Establishment Ltd.)",
+          "url": "https://kb.breeam.com/knowledgebase/using-breeam-certification-mark/"
+        }
+      ]
+    },
     "ui": {
       "subtitle": "Je conjugue la sensibilité de la conception avec la rigueur de l’analyse environnementale. Une approche au service de projets certifiés et performants.",
       "title": "Une culture de la conception,\nune expertise en durabilité.",
       "role": "Conception et pilotage de projets publics",
+      "bio": "Après plus de 10 ans d’expérience entre le Maroc et la France, j’ai développé une double compétence rare : la capacité de concevoir des espaces esthétiques tout en maîtrisant les exigences techniques les plus complexes des certifications internationales.",
+      "internshipDesc": "Stage de 2 mois : immersion technologique et BIM.",
       "button": "Préparer un email",
       "note": "Ce formulaire prépare un email dans votre application de messagerie. Vous pourrez le relire avant de l’envoyer.",
       "status": "Votre application de messagerie va s’ouvrir avec votre message. Si elle ne s’ouvre pas, écrivez à contact@hananediouane.com.",
@@ -212,7 +267,7 @@ export const content = {
     "about": {
       "label": "Background",
       "title": "A culture of design,\nexpertise in sustainability.",
-      "bio": "With over 10 years of experience spanning Morocco, the US, and France, I have developed a rare dual skill set: the ability to design aesthetic spaces while mastering the complex technical requirements of international certifications.",
+      "bio": "With over 10 years of experience spanning Morocco and France, I have developed a rare dual skill set: the ability to design aesthetic spaces while mastering the complex technical requirements of international certifications.",
       "exp_title": "Experience",
       "edu_title": "Education",
       "cert_title": "Certifications",
@@ -233,7 +288,7 @@ export const content = {
           "year": "2015",
           "role": "Intern",
           "company": "Autodesk, San Francisco",
-          "desc": "Technology immersion and BIM."
+          "desc": "Two-month internship: technology immersion and BIM."
         }
       ],
       "formation": [
@@ -250,52 +305,60 @@ export const content = {
       ],
       "certifications": [
         {
-          "title": "LEED AP Building Design + Construction (BD+C)",
-          "org": "USGBC / GBCI",
+          "title": "LEED AP® Building Design + Construction",
+          "org": "U.S. Green Building Council® / GBCI",
           "desc": "Specialized certification in green building design and construction. Expertise in integrating sustainable strategies from the design phase onward.",
-          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604"
+          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604",
+          "short": "LEED AP® BD+C"
         },
         {
-          "title": "LEED AP Homes",
-          "org": "USGBC / GBCI",
-          "desc": "Specialization in sustainable residential design. Expertise in LEED criteria for single-family homes and low-rise multifamily housing.",
-          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604"
+          "title": "LEED AP® Homes",
+          "org": "U.S. Green Building Council® / GBCI",
+          "desc": "Specialization in sustainable residential design. Expertise in LEED® criteria for single-family homes and low-rise multifamily housing.",
+          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604",
+          "short": "LEED AP® Homes"
         },
         {
-          "title": "WELL Accredited Professional (WELL AP)",
-          "org": "IWBI",
-          "desc": "Expertise in health and wellbeing-centered design. Application of the WELL standard for air quality, light, acoustic and thermal comfort.",
-          "link": "https://account.wellcertified.com/directories/users/hanane-1"
+          "title": "WELL Accredited Professional™ (WELL AP™)",
+          "org": "International WELL Building Institute",
+          "desc": "Expertise in health and wellbeing-centered design. Application of the WELL™ standard for air quality, light, acoustic and thermal comfort.",
+          "link": "https://account.wellcertified.com/directories/users/hanane-1",
+          "short": "WELL AP™"
         },
         {
-          "title": "NF Habitat – NF Habitat HQE Technical Referent",
-          "org": "Certivéa / Alliance HQE",
+          "title": "NF Habitat – NF Habitat HQE™ Technical Referent",
+          "org": "CERQUAL Qualitel Certification",
           "desc": "French High Environmental Quality framework. Mastery of 14 targets covering eco-construction, eco-management, comfort and health.",
-          "link": "https://www.qualitel.org/professionnels/uploads/Liste_Referents_Technique.pdf#page=17"
+          "link": "https://www.qualitel.org/professionnels/uploads/Liste_Referents_Technique.pdf#page=17",
+          "short": "NF Habitat HQE™ Technical Referent"
         },
         {
           "title": "Living Future Accreditation (LFA)",
-          "org": "ILFI",
+          "org": "International Living Future Institute",
           "desc": "Regenerative design certification. Expertise in Living Building Challenge, Declare and Just programs for buildings that go beyond sustainable to regenerative.",
-          "link": "https://www.linkedin.com/posts/living-future-europe_livingfutureeurope-lfa-regenerativedesign-activity-7113085499493236736-kxrg/"
+          "link": "https://www.linkedin.com/posts/living-future-europe_livingfutureeurope-lfa-regenerativedesign-activity-7113085499493236736-kxrg/",
+          "short": "LFA"
         },
         {
-          "title": "Project Management Professional (PMP)",
-          "org": "PMI",
+          "title": "Project Management Professional (PMP)®",
+          "org": "Project Management Institute, Inc.",
           "desc": "Globally recognized project management certification. Advanced skills in planning, execution and monitoring of complex projects.",
-          "link": "https://www.credly.com/badges/3923f3ee-d027-419b-b966-b490c5813aad/public_url"
+          "link": "https://www.credly.com/badges/3923f3ee-d027-419b-b966-b490c5813aad/public_url",
+          "short": "PMP® certification"
         },
         {
-          "title": "Fitwel Ambassador",
+          "title": "Fitwel® Ambassador",
           "org": "Center for Active Design",
           "desc": "Building health impact certification. Evidence-based approach integrating physical activity, food security and mental wellbeing into architectural design.",
-          "link": "https://www.fitwel.org/ambassadors"
+          "link": "https://www.fitwel.org/ambassadors",
+          "short": "Fitwel® Ambassador"
         },
         {
           "title": "EcoDistricts Accredited Professional (AP)",
           "org": "EcoDistricts",
           "desc": "Certification in sustainable neighborhood-scale urban development. Expertise in the EcoDistricts Protocol built on equity, resilience and climate protection.",
-          "link": ""
+          "link": "",
+          "short": "EcoDistricts AP"
         }
       ]
     },
@@ -317,12 +380,12 @@ export const content = {
         {
           "num": "02",
           "title": "Environmental\nConsulting",
-          "desc": "Strategic support for obtaining HQE, BREEAM, WELL, and LEED certifications.",
+          "desc": "Strategic support for obtaining HQE™, BREEAM®, WELL™, and LEED® certifications.",
           "tags": [
-            "LEED",
-            "WELL",
-            "HQE",
-            "BREEAM"
+            "LEED®",
+            "WELL™",
+            "HQE™",
+            "BREEAM®"
           ]
         },
         {
@@ -338,12 +401,13 @@ export const content = {
         {
           "num": "04",
           "title": "Training\n& Mentoring",
-          "desc": "Intensive preparation for LEED and WELL accreditation exams. Methodology and decoding.",
+          "desc": "Intensive preparation for LEED® and WELL™ accreditation exams. Methodology and decoding.",
           "tags": [
-            "LEED GA",
-            "LEED AP",
-            "WELL AP"
-          ]
+            "LEED® Green Associate™",
+            "LEED AP®",
+            "WELL AP™"
+          ],
+          "notice": "Independent exam preparation: Hanane Diouane has no affiliation with U.S. Green Building Council® or Green Business Certification Inc.™ (GBCI), and does not administer the LEED AP® or LEED® Green Associate™ credential programs. Her training and services are neither endorsed nor recommended by USGBC® or GBCI."
         }
       ]
     },
@@ -368,10 +432,56 @@ export const content = {
       "portfolio": "Portfolio",
       "courses": "Courses"
     },
+    "trademarks": {
+      "heading": "Trademarks and credentials",
+      "intro": "The marks mentioned belong to the organizations below. PMP and Project Management Professional are registered marks of Project Management Institute, Inc.",
+      "training": "Independent exam preparation: Hanane Diouane has no affiliation with U.S. Green Building Council® or Green Business Certification Inc.™ (GBCI), and does not administer the LEED AP® or LEED® Green Associate™ credential programs. Her training and services are neither endorsed nor recommended by USGBC® or GBCI.",
+      "pmp": "PMP® certification",
+      "nf": "NF Habitat HQE™ Technical Referent",
+      "owners": [
+        {
+          "marks": "LEED®, LEED AP® & LEED® Green Associate™",
+          "owner": "U.S. Green Building Council®",
+          "url": "https://www.usgbc.org/"
+        },
+        {
+          "marks": "WELL™ & WELL AP™",
+          "owner": "International WELL Building Institute",
+          "url": "https://www.wellcertified.com/"
+        },
+        {
+          "marks": "PMP® & Project Management Professional",
+          "owner": "Project Management Institute, Inc.",
+          "url": "https://www.pmi.org/"
+        },
+        {
+          "marks": "Fitwel®",
+          "owner": "U.S. Department of Health and Human Services (HHS)",
+          "url": "https://www.fitwel.org/fitwel-marketing-guidelines/"
+        },
+        {
+          "marks": "NF",
+          "owner": "AFNOR",
+          "url": "https://marque-nf.com/mentions-legales/"
+        },
+        {
+          "marks": "HQE™",
+          "owner": "Alliance HQE-GBC",
+          "url": "https://www.hqegbc.org/qui-sommes-nous-alliance-hqe-gbc/usage-de-la-marque-hqe/"
+        },
+        {
+          "marks": "BREEAM®",
+          "owner": "BRE (Building Research Establishment Ltd.)",
+          "url": "https://kb.breeam.com/knowledgebase/using-breeam-certification-mark/"
+        }
+      ]
+    },
     "ui": {
       "subtitle": "I combine design sensitivity with the rigour of environmental analysis. An approach serving certified, high-performance projects.",
       "title": "A culture of design,\nexpertise in sustainability.",
       "role": "Public project design and coordination",
+      "bio": "With over 10 years of experience spanning Morocco and France, I have developed a rare dual skill set: the ability to design aesthetic spaces while mastering the complex technical requirements of international certifications.",
+      "internshipDesc": "Two-month internship: technology immersion and BIM.",
       "button": "Prepare an email",
       "note": "This form prepares an email in your email application. You can review it before sending.",
       "status": "Your email application will open with your message. If it does not open, write to contact@hananediouane.com.",
@@ -406,7 +516,7 @@ export const content = {
     "about": {
       "label": "مساري المهني",
       "title": "ثقافة في التصميم،\nوخبرة في الاستدامة.",
-      "bio": "بعد أكثر من 10 سنوات من الخبرة بين المغرب والولايات المتحدة وفرنسا، طورت مهارة مزدوجة نادرة: القدرة على تصميم مساحات جمالية مع إتقان المتطلبات التقنية الأكثر تعقيدًا للشهادات الدولية.",
+      "bio": "بعد أكثر من 10 سنوات من الخبرة بين المغرب وفرنسا، طورت مهارة مزدوجة نادرة: القدرة على تصميم مساحات جمالية مع إتقان المتطلبات التقنية الأكثر تعقيدًا للشهادات الدولية.",
       "exp_title": "الخبرة المهنية",
       "edu_title": "التكوين",
       "cert_title": "الشهادات",
@@ -427,7 +537,7 @@ export const content = {
           "year": "2015",
           "role": "متدربة",
           "company": "أوتوديسك، سان فرانسيسكو",
-          "desc": "الانغماس التكنولوجي ونمذجة معلومات البناء."
+          "desc": "تدريب لمدة شهرين في التكنولوجيا ونمذجة معلومات البناء."
         }
       ],
       "formation": [
@@ -444,52 +554,60 @@ export const content = {
       ],
       "certifications": [
         {
-          "title": "LEED AP Building Design + Construction (BD+C)",
-          "org": "USGBC / GBCI",
+          "title": "LEED AP® Building Design + Construction",
+          "org": "U.S. Green Building Council® / GBCI",
           "desc": "شهادة متخصصة في تصميم وبناء المباني الخضراء. خبرة في دمج الاستراتيجيات المستدامة منذ مرحلة التصميم.",
-          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604"
+          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604",
+          "short": "LEED AP® BD+C"
         },
         {
-          "title": "LEED AP Homes",
-          "org": "USGBC / GBCI",
-          "desc": "تخصص في التصميم السكني المستدام. إتقان معايير LEED للمنازل والمساكن الجماعية منخفضة الارتفاع.",
-          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604"
+          "title": "LEED AP® Homes",
+          "org": "U.S. Green Building Council® / GBCI",
+          "desc": "تخصص في التصميم السكني المستدام. إتقان معايير LEED® للمنازل والمساكن الجماعية منخفضة الارتفاع.",
+          "link": "https://www.usgbc.org/people/hanane-tirich/0010977604",
+          "short": "LEED AP® Homes"
         },
         {
-          "title": "WELL Accredited Professional (WELL AP)",
-          "org": "IWBI",
-          "desc": "خبرة في التصميم المرتكز على صحة ورفاهية المستخدمين. تطبيق معيار WELL لجودة الهواء والإضاءة والراحة الحرارية والصوتية.",
-          "link": "https://account.wellcertified.com/directories/users/hanane-1"
+          "title": "WELL Accredited Professional™ (WELL AP™)",
+          "org": "International WELL Building Institute",
+          "desc": "خبرة في التصميم المرتكز على صحة ورفاهية المستخدمين. تطبيق معيار WELL™ لجودة الهواء والإضاءة والراحة الحرارية والصوتية.",
+          "link": "https://account.wellcertified.com/directories/users/hanane-1",
+          "short": "WELL AP™"
         },
         {
-          "title": "مرجع تقني NF Habitat – NF Habitat HQE",
-          "org": "Certivéa / Alliance HQE",
+          "title": "مرجع تقني NF Habitat – NF Habitat HQE™",
+          "org": "CERQUAL Qualitel Certification",
           "desc": "المرجعية الفرنسية للجودة البيئية العالية. إتقان الأهداف الأربعة عشر التي تشمل البناء البيئي والإدارة البيئية والراحة والصحة.",
-          "link": "https://www.qualitel.org/professionnels/uploads/Liste_Referents_Technique.pdf#page=17"
+          "link": "https://www.qualitel.org/professionnels/uploads/Liste_Referents_Technique.pdf#page=17",
+          "short": "مرجع تقني NF Habitat HQE™"
         },
         {
           "title": "Living Future Accreditation (LFA)",
-          "org": "ILFI",
+          "org": "International Living Future Institute",
           "desc": "شهادة في التصميم التجديدي. إتقان برامج تحدي المباني الحية وDeclare وJust لمبانٍ تتجاوز الاستدامة نحو التجدد البيئي.",
-          "link": "https://www.linkedin.com/posts/living-future-europe_livingfutureeurope-lfa-regenerativedesign-activity-7113085499493236736-kxrg/"
+          "link": "https://www.linkedin.com/posts/living-future-europe_livingfutureeurope-lfa-regenerativedesign-activity-7113085499493236736-kxrg/",
+          "short": "LFA"
         },
         {
-          "title": "Project Management Professional (PMP)",
-          "org": "PMI",
+          "title": "Project Management Professional (PMP)®",
+          "org": "Project Management Institute, Inc.",
           "desc": "شهادة إدارة المشاريع المعترف بها عالمياً. مهارات متقدمة في التخطيط والتنفيذ ومتابعة المشاريع المعقدة.",
-          "link": "https://www.credly.com/badges/3923f3ee-d027-419b-b966-b490c5813aad/public_url"
+          "link": "https://www.credly.com/badges/3923f3ee-d027-419b-b966-b490c5813aad/public_url",
+          "short": "شهادة PMP®"
         },
         {
-          "title": "Fitwel Ambassador",
+          "title": "Fitwel® Ambassador",
           "org": "Center for Active Design",
           "desc": "شهادة تركز على التأثير الصحي للمباني. نهج قائم على الأدلة يدمج النشاط البدني والأمن الغذائي والصحة النفسية في التصميم المعماري.",
-          "link": "https://www.fitwel.org/ambassadors"
+          "link": "https://www.fitwel.org/ambassadors",
+          "short": "Fitwel® Ambassador"
         },
         {
           "title": "EcoDistricts Accredited Professional (AP)",
           "org": "EcoDistricts",
           "desc": "شهادة في التنمية الحضرية المستدامة على مستوى الأحياء. إتقان بروتوكول EcoDistricts القائم على العدالة والمرونة وحماية المناخ.",
-          "link": ""
+          "link": "",
+          "short": "EcoDistricts AP"
         }
       ]
     },
@@ -511,12 +629,12 @@ export const content = {
         {
           "num": "٠٢",
           "title": "استشارات\nالجودة البيئية",
-          "desc": "دعم استراتيجي للحصول على شهادات HQE و BREEAM و WELL و LEED.",
+          "desc": "دعم استراتيجي للحصول على شهادات HQE™ و BREEAM® و WELL™ و LEED®.",
           "tags": [
-            "LEED",
-            "WELL",
-            "HQE",
-            "BREEAM"
+            "LEED®",
+            "WELL™",
+            "HQE™",
+            "BREEAM®"
           ]
         },
         {
@@ -532,12 +650,13 @@ export const content = {
         {
           "num": "٠٤",
           "title": "التدريب\nوالتوجيه",
-          "desc": "تحضير مكثف لامتحانات اعتماد LEED و WELL. منهجية وفك رموز الأسئلة.",
+          "desc": "تحضير مكثف لامتحانات اعتماد LEED® و WELL™. منهجية وفك رموز الأسئلة.",
           "tags": [
-            "LEED GA",
-            "LEED AP",
-            "WELL AP"
-          ]
+            "LEED® Green Associate™",
+            "LEED AP®",
+            "WELL AP™"
+          ],
+          "notice": "تحضير مستقل للامتحانات: لا تتبع حنان ديوان U.S. Green Building Council® أو Green Business Certification Inc.™ (GBCI)، ولا تدير برامج اعتماد LEED AP® أو LEED® Green Associate™. ولا تقدم USGBC® أو GBCI أي تأييد أو توصية بشأن دوراتها أو خدماتها."
         }
       ]
     },
@@ -562,10 +681,56 @@ export const content = {
       "portfolio": "أعمالي",
       "courses": "تدريبات"
     },
+    "trademarks": {
+      "heading": "العلامات التجارية والاعتمادات",
+      "intro": "العلامات المذكورة مملوكة للجهات التالية. PMP وProject Management Professional علامتان مسجلتان باسم Project Management Institute, Inc.",
+      "training": "تحضير مستقل للامتحانات: لا تتبع حنان ديوان U.S. Green Building Council® أو Green Business Certification Inc.™ (GBCI)، ولا تدير برامج اعتماد LEED AP® أو LEED® Green Associate™. ولا تقدم USGBC® أو GBCI أي تأييد أو توصية بشأن دوراتها أو خدماتها.",
+      "pmp": "شهادة PMP®",
+      "nf": "مرجع تقني NF Habitat HQE™",
+      "owners": [
+        {
+          "marks": "LEED®, LEED AP® & LEED® Green Associate™",
+          "owner": "U.S. Green Building Council®",
+          "url": "https://www.usgbc.org/"
+        },
+        {
+          "marks": "WELL™ & WELL AP™",
+          "owner": "International WELL Building Institute",
+          "url": "https://www.wellcertified.com/"
+        },
+        {
+          "marks": "PMP® & Project Management Professional",
+          "owner": "Project Management Institute, Inc.",
+          "url": "https://www.pmi.org/"
+        },
+        {
+          "marks": "Fitwel®",
+          "owner": "U.S. Department of Health and Human Services (HHS)",
+          "url": "https://www.fitwel.org/fitwel-marketing-guidelines/"
+        },
+        {
+          "marks": "NF",
+          "owner": "AFNOR",
+          "url": "https://marque-nf.com/mentions-legales/"
+        },
+        {
+          "marks": "HQE™",
+          "owner": "Alliance HQE-GBC",
+          "url": "https://www.hqegbc.org/qui-sommes-nous-alliance-hqe-gbc/usage-de-la-marque-hqe/"
+        },
+        {
+          "marks": "BREEAM®",
+          "owner": "BRE (Building Research Establishment Ltd.)",
+          "url": "https://kb.breeam.com/knowledgebase/using-breeam-certification-mark/"
+        }
+      ]
+    },
     "ui": {
       "subtitle": "أجمع بين حساسية التصميم ودقة التحليل البيئي، في مقاربة تخدم مشاريع معتمدة وعالية الأداء.",
       "title": "ثقافة في التصميم،\nوخبرة في الاستدامة.",
       "role": "تصميم وتنسيق المشاريع العامة",
+      "bio": "بعد أكثر من 10 سنوات من الخبرة بين المغرب وفرنسا، طورت مهارة مزدوجة نادرة: القدرة على تصميم مساحات جمالية مع إتقان المتطلبات التقنية الأكثر تعقيدًا للشهادات الدولية.",
+      "internshipDesc": "تدريب لمدة شهرين في التكنولوجيا ونمذجة معلومات البناء.",
       "button": "إعداد رسالة بريد إلكتروني",
       "note": "يُعدّ هذا النموذج رسالة في تطبيق البريد الإلكتروني الخاص بك. يمكنك مراجعتها قبل إرسالها.",
       "status": "سيفتح تطبيق البريد الإلكتروني برسالتك. إذا لم يفتح، يمكنك الكتابة إلى contact@hananediouane.com.",
