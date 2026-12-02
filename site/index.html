@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanane Diouane — Coming soon</title>
+  <meta name="description" content="Hanane Diouane — Un nouvel espace éditorial se prépare. Bientôt en ligne.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#FAF9F5">
+  <link rel="canonical" href="https://hananediouane.com/">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <style>
+    :root {
+      --paper: #FAF9F5;
+      --dot: #CBC6B8;
+      --ink: #1C1B19;
+      --ink-soft: #484640;
+      --yellow: #FEF08A;
+      --yellow-deep: #FDE047;
+      --coral: #E05A47;
+      --f-hand: 'Patrick Hand', 'Segoe Print', cursive, sans-serif;
+      --f-note: 'Caveat', 'Segoe Script', cursive, sans-serif;
+      --f-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-sketch: 235px 16px 215px 18px / 18px 225px 16px 245px;
+      --radius-pill: 145px 14px 135px 16px / 16px 140px 14px 155px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--paper);
+      background-image: radial-gradient(var(--dot) 1.25px, transparent 1.25px);
+      background-size: 18px 18px;
+      color: var(--ink);
+      font-family: var(--f-body);
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 5vw, 3.5rem);
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+    }
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 1.75rem 0;
+      border-bottom: 2px dashed rgba(28, 27, 25, 0.28);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: inherit;
+      text-decoration: none;
+    }
+    .brand img {
+      width: 2.65rem;
+      height: 2.65rem;
+      border-radius: 50%;
+      display: block;
+    }
+    .brand-name {
+      font-family: var(--f-hand);
+      font-size: 1.45rem;
+      line-height: 1;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 0.25rem 0.9rem;
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      box-shadow: 2.5px 2.5px 0 var(--ink);
+      font-family: var(--f-hand);
+      font-size: 1.05rem;
+      white-space: nowrap;
+    }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4rem);
+      padding: 3rem 0 3.5rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--f-note);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--coral);
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-family: var(--f-hand);
+      font-weight: 400;
+      font-size: clamp(3.8rem, 8vw, 6.6rem);
+      line-height: 0.96;
+      margin-bottom: 1.6rem;
+    }
+    h1 span {
+      background: linear-gradient(transparent 18%, var(--yellow-deep) 18%, var(--yellow-deep) 90%, transparent 90%);
+      padding: 0 0.18em;
+      border-radius: 8px;
+    }
+    .description {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: var(--ink);
+      max-width: 44ch;
+      margin-bottom: 0.9rem;
+    }
+    .english {
+      font-size: 0.98rem;
+      line-height: 1.6;
+      color: var(--ink-soft);
+      max-width: 44ch;
+    }
+    .sketch-card {
+      background: #FFFFFF;
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-sketch);
+      box-shadow: 5px 5px 0 var(--ink);
+      padding: 1.75rem;
+      position: relative;
+      max-width: 460px;
+      width: 100%;
+      justify-self: end;
+    }
+    .washi {
+      position: absolute;
+      top: -0.8rem;
+      right: 1.6rem;
+      padding: 0.15rem 0.9rem;
+      background: rgba(254, 240, 138, 0.95);
+      border: 1.8px solid var(--ink);
+      border-radius: 4px;
+      font-family: var(--f-hand);
+      font-size: 0.98rem;
+      transform: rotate(2deg);
+    }
+    .sketch-card svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 1.35rem 0 1.8rem;
+      border-top: 2px dashed rgba(28, 27, 25, 0.25);
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+    }
+    footer strong {
+      font-family: var(--f-hand);
+      font-weight: 400;
+      font-size: 1.08rem;
+      color: var(--ink);
+    }
+    @media (max-width: 760px) {
+      main {
+        grid-template-columns: 1fr;
+        padding: 2.2rem 0 2.5rem;
+      }
+      .sketch-card {
+        justify-self: center;
+        max-width: 360px;
+      }
+      .status-pill {
+        font-size: 0.95rem;
+        padding: 0.2rem 0.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="brand" href="/" aria-label="Hanane Diouane — Accueil">
+        <img src="./assets/img/avatar-4b.svg" alt="" width="42" height="42">
+        <span class="brand-name">Hanane Diouane</span>
+      </a>
+      <span class="status-pill">Bientôt en ligne</span>
+    </header>
+
+    <main id="main">
+      <section class="intro" aria-labelledby="headline">
+        <p class="eyebrow">✎ Un nouvel espace éditorial se prépare…</p>
+        <h1 id="headline" lang="en">Coming<br><span>soon.</span></h1>
+        <p class="description">De nouveaux carnets illustrés et ressources sur le bâtiment durable arrivent prochainement.</p>
+        <p class="english" lang="en">New illustrated editions and green building resources are taking shape. See you here soon.</p>
+      </section>
+
+      <div class="sketch-card" aria-hidden="true">
+        <span class="washi">Édition en cours</span>
+        <svg viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="14" y="18" width="392" height="244" rx="14" fill="#FAF9F5" stroke="#1C1B19" stroke-width="2.4"/>
+          <!-- Sun doodle -->
+          <circle cx="88" cy="76" r="22" fill="#FEF08A" stroke="#1C1B19" stroke-width="2.8"/>
+          <g stroke="#1C1B19" stroke-width="2.5" stroke-linecap="round">
+            <line x1="88" y1="42" x2="88" y2="33"/>
+            <line x1="88" y1="119" x2="88" y2="110"/>
+            <line x1="45" y1="76" x2="54" y2="76"/>
+            <line x1="122" y1="76" x2="131" y2="76"/>
+            <line x1="58" y1="46" x2="64" y2="52"/>
+            <line x1="112" y1="100" x2="118" y2="106"/>
+            <line x1="118" y1="46" x2="112" y2="52"/>
+            <line x1="64" y1="100" x2="58" y2="106"/>
+          </g>
+          <!-- Bioclimatic building sketch -->
+          <polygon points="142,218 142,138 258,138 258,218" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2.8" stroke-linejoin="round"/>
+          <rect x="136" y="126" width="128" height="12" rx="3" fill="#FEF08A" stroke="#1C1B19" stroke-width="2.6"/>
+          <rect x="162" y="158" width="26" height="34" rx="3" fill="#FAF9F5" stroke="#1C1B19" stroke-width="2.2"/>
+          <rect x="202" y="158" width="36" height="60" rx="3" fill="#FAF9F5" stroke="#1C1B19" stroke-width="2.2"/>
+          <!-- Pitched roof wing -->
+          <polygon points="258,218 258,150 318,104 378,150 378,218" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2.8" stroke-linejoin="round"/>
+          <polyline points="252,154 318,100 384,154" stroke="#1C1B19" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Reflected ray -->
+          <path d="M118 90 L184 122 L224 78" stroke="#E05A47" stroke-width="2.8" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="212,77 225,77 224,90" stroke="#E05A47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Set square & coral check -->
+          <polygon points="54,218 112,180 112,218" fill="#FEF08A" stroke="#1C1B19" stroke-width="2.6" stroke-linejoin="round"/>
+          <g transform="rotate(-7 346 72)">
+            <rect x="322" y="48" width="48" height="48" rx="11" fill="#E05A47" stroke="#1C1B19" stroke-width="2.8"/>
+            <polyline points="334,72 343,81 359,62" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <line x1="40" y1="218" x2="390" y2="218" stroke="#1C1B19" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </main>
+
+    <footer>
+      <span><strong>hananediouane.com</strong></span>
+      <span>À très bientôt <span aria-hidden="true">·</span> <span lang="en">See you soon</span></span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="800" height="800">
+  <!-- Avatar 04B Hand-Crafted: Croquis d'Atelier & Washi Tape (esprit carnet à croquis + crayon) -->
+  <defs>
+    <pattern id="hcGridB" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#D5D2C8"/>
+    </pattern>
+  </defs>
+  <circle cx="80" cy="80" r="75" fill="#FAF9F5"/>
+  <circle cx="80" cy="80" r="71" fill="url(#hcGridB)"/>
+  <!-- Double sketchy ink circle -->
+  <path d="M78,8 C120,7 152,38 151,81 C150,122 119,152 78,151 C37,150 8,119 9,78 C10,38 41,9 78,8 Z" fill="none" stroke="#1C1B19" stroke-width="2.5"/>
+  <path d="M82,11 C121,12 149,43 148,82 C147,121 115,149 76,149 C39,149 11,117 11,79" fill="none" stroke="#1C1B19" stroke-width="1.2" stroke-dasharray="6 3"/>
+
+  <!-- Washi tape yellow strip at top -->
+  <path d="M52,24 L108,21 L106,33 L50,35 Z" fill="#FEF08A" opacity="0.9" stroke="#1C1B19" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Tilted Hand-Drawn Spectacles + Sketchy Set Square -->
+  <g transform="rotate(-4 80 62)">
+    <path d="M36,56 C58,50 102,50 124,55 C126,62 124,70 119,72 C96,75 60,75 37,71 Z" fill="#FEF08A" opacity="0.75"/>
+    <circle cx="62" cy="61" r="12.5" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2.8"/>
+    <circle cx="98" cy="61" r="12.5" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2.8"/>
+    <path d="M74.5,61 C77,57 83,57 85.5,61" fill="none" stroke="#1C1B19" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Happy curved wink/eyes -->
+    <path d="M57,61 Q62,56 67,61" fill="none" stroke="#1C1B19" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="98" cy="61" r="3.5" fill="#1C1B19"/>
+  </g>
+
+  <!-- Sketchy Set-Square + Coral Pencil -->
+  <path d="M44,124 L114,82 L114,124 Z" fill="#FFFFFF" stroke="#1C1B19" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M72,117 L105,97 L105,117 Z" fill="#FEF08A" stroke="#1C1B19" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Hand-drawn Coral Check Stamp -->
+  <g transform="rotate(-8 50 103)">
+    <rect x="36" y="90" width="26" height="26" rx="7" fill="#E05A47" stroke="#1C1B19" stroke-width="2.6"/>
+    <path d="M42,103 L47,109 L56,97" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
